@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XnaContent xmlns:Graphics="Microsoft.Xna.Framework.Content.Pipeline.Graphics">
+  <Asset Type="Graphics:FontDescription">
+    <FontName>Arial</FontName>
+    <Size>16</Size>
+    <Spacing>0</Spacing>
+    <UseKerning>true</UseKerning>
+    <Style>Regular</Style>
+
+    <!-- Optional: uncomment if you want a fallback symbol -->
+    <!-- <DefaultCharacter>*</DefaultCharacter> -->
+
+    <CharacterRegions>
+      <!-- Basic Latin -->
+      <CharacterRegion>
+        <Start> </Start>
+        <End>~</End>
+      </CharacterRegion>
+
+      <!-- Czech and Extended Latin -->
+      <CharacterRegion>
+        <Start>Á</Start>
+        <End>ž</End>
+      </CharacterRegion>
+
+      <!-- Cyrillic uppercase -->
+      <CharacterRegion>
+        <Start>А</Start>
+        <End>Я</End>
+      </CharacterRegion>
+
+      <!-- Cyrillic lowercase -->
+      <CharacterRegion>
+        <Start>а</Start>
+        <End>я</End>
+      </CharacterRegion>
+
+      <!-- Ё and ё -->
+      <CharacterRegion>
+        <Start>Ё</Start>
+        <End>ё</End>
+      </CharacterRegion>
+
+      <!-- Digits -->
+      <CharacterRegion>
+        <Start>0</Start>
+        <End>9</End>
+      </CharacterRegion>
+
+      <!-- Latin uppercase -->
+      <CharacterRegion>
+        <Start>A</Start>
+        <End>Z</End>
+      </CharacterRegion>
+
+      <!-- Latin lowercase -->
+      <CharacterRegion>
+        <Start>a</Start>
+        <End>z</End>
+      </CharacterRegion>
+    </CharacterRegions>
+  </Asset>
+</XnaContent>
